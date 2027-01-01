@@ -78,3 +78,19 @@ python run_pipeline.py
 
 ## Version Control
 Git and GitHub are used for version control and collaboration through branches, commits, pushes, pulls and pull requests.
+
+## Final Project Completion
+
+The data preprocessing pipeline has been successfully completed and executed.
+
+The following operations were performed:
+1. Missing values were detected and handled using median and mode.
+2. Duplicate records were detected in the dataset.
+3. Duplicate records were removed while retaining the first occurrence.
+4. The complete preprocessing workflow was automated using Python.
+
+The final processed dataset was successfully generated as `final_dataset.csv`.
+
+Both contributors completed their assigned tasks and collaborated using Git and GitHub through cloning, branching, committing, pushing, pulling and merging.
+
+**Project Status: Successfully Completed.**
